@@ -306,6 +306,21 @@ The **Mode** of a Beta($\alpha,\beta$) Posterior distribution gives the **Maximu
 \hat{\theta}_{\mathsf{MAP}} =\dfrac{\alpha-1}{\alpha+\beta-2}
 ```
 
+:::{tip} MAP and MLE: which curve do we differentiate?
+:label: tip:bay_mapmle
+* $\hat{\theta}_{\mathsf{MLE}}$: differentiate the **Likelihood** with respect to $\theta$ and set it to zero.
+* $\hat{\theta}_{\mathsf{MAP}}$: differentiate the **Posterior** with respect to $\theta$ and set it to zero.
+
+In both cases it is easier to differentiate the log. For a $\mathsf{Beta}(\alpha, \beta)$ Posterior, $\ln P(\theta|y) = (\alpha-1)\ln\theta + (\beta-1)\ln(1-\theta) + \text{const}$, so
+
+```{math}
+\frac{d}{d\theta}\ln P(\theta|y) = \frac{\alpha-1}{\theta} - \frac{\beta-1}{1-\theta} = 0
+\quad\Rightarrow\quad \hat{\theta}_{\mathsf{MAP}} = \frac{\alpha-1}{\alpha+\beta-2}
+```
+
+The Posterior is proportional to the Likelihood times the Prior. With a uniform Prior the Posterior has the same shape as the Likelihood, so both peak at the same place: $\hat{\theta}_{\mathsf{MAP}} = \hat{\theta}_{\mathsf{MLE}}$.
+:::
+
 
 The Beta **Expectation and Variance** are[^note2]:
 
@@ -354,6 +369,32 @@ $\mathsf{Beta}(100,100)$: symmetric bell at 0.5 — strong belief that $\theta \
 
 
 
+
+---
+
+(sec:bay_betaisbinom)=
+### The Beta is the Binomial, read the other way
+
+Take the [Binomial PMF](#eq:pmf_binpmf), and fix the data instead of the parameter: $y$ successes in $n$ tries. Read as a function of $\theta$, it is the Binomial Likelihood. Scaled so that its area is 1, it is exactly a Beta distribution:
+
+```{math}
+:label: eq:bay_betaisbinom
+\mathsf{Beta}(\theta;\; y+1,\; n-y+1) = (n+1)\binom{n}{y}\,\theta^{y}(1-\theta)^{n-y}
+```
+
+The factor $(n+1)\binom{n}{y}$ does not depend on $\theta$. It is $1/B(y+1,\, n-y+1)$, and only makes the area under the curve equal to 1.
+
+[](#fig:bay_betaisbinom) shows this with the numbers from [Alf's trick shot](#sec:bay_toybin): $y = 2$ successes in $n = 10$ tries. On the left, with $\theta$ fixed, the Binomial is a PMF in the data: discrete bars. On the right, with the data fixed, the same formula is a continuous curve in $\theta$, with exactly the shape of a $\mathsf{Beta}(3, 9)$.
+
+:::{figure}
+:label: fig:bay_betaisbinom
+:width: 100%
+![](/figures/BinomLikeBeta.png)
+
+The same Binomial formula, $n = 10$. Left: as a PMF in the data $k$, with $\theta = 0.2$ fixed. Right: as a Likelihood in $\theta$, with $y = 2$ fixed and scaled to area 1 (green dashed), on top of $\mathsf{Beta}(3, 9)$ (blue).
+:::
+
+So a $\mathsf{Beta}(\alpha, \beta)$ Prior behaves like $\alpha - 1$ successes and $\beta - 1$ failures that we have already seen. That is why the Beta is the conjugate prior for the Binomial and the Bernoulli: multiplying it by the Likelihood just adds the new successes and failures.
 
 ---
 

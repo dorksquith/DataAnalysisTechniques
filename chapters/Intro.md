@@ -14,53 +14,71 @@ numbering: false
 # Data Analysis Techniques 890F3 ![ML is stats](/figures/ml-is-stats.png)
 
 
-This module explores how to use probability and statistics to analyse data and is currently organised in two volumes.
+This module teaches the probability and statistics needed to draw reliable conclusions from data, with every method implemented in Python. These notes are the core material: 13 chapters in two volumes, each with Python you can run in your browser, plus [workshops](../workshops/Workshops.md) with solutions and appendices on coding and mathematics. Around 60 students take the module each year, from MSc Data Science, MSc Physics, MPhys, PhD and other courses.
 
-(coursework)=
-::::{dropdown} Quick Start (Coursework) Instructions
+::::{grid} 1 1 2 2
 
-If you have set up python, pip on your computer and are in a folder containing the myst.yml, requirements.txt, and eg Report.md files (for example if you are in one of the template coursework folders I have provided), you can run these steps:
+:::{card} Part 1: Probability & Statistics
+The foundations: describing data, probability, the Normal distribution and hypothesis testing.
 
-```
-# 1. Create virtual python environment
+1. [Terminology & Concepts](#chapter:tandc)
+2. [Probability Essentials](#chapter:pe)
+3. [Describing Data](#chapter:dd)
+4. [The Normal Distribution](#chapter:norm)
+5. [Hypothesis Tests](#chapter:hyp)
+6. [Normal Tests](#chapter:normt)
 
-python3 -m venv .venv
+From 2027/28 (planned), Part 1 becomes prerequisite material to study before the module starts.
+:::
 
-# 2. Activate virtual python environment
+:::{card} Part 2: Parameter Estimation & Fitting
+Estimating parameters and their uncertainties, fitting and comparing models, and Bayesian inference.
 
-# on mac osx or unix
-source .venv/bin/activate
+7. [Estimators Intro](#chapter:ei)
+8. [Discrete Probabilities & Likelihoods](#chapter:pmf)
+9. [Continuous Probabilities & Likelihoods](#chapter:pdf)
+10. [Maximum Likelihood Estimation](#chapter:mle)
+11. [Linear Regression](#chapter:lse)
+12. [Bayesian Inference](#chapter:bay)
+13. [Predicting the Future](#chapter:mcmc)
 
-# on windows
-.venv\Scripts\activate
+From 2027/28 (planned), Part 2 is what we cover in term.
+:::
 
-# 3. Install dependencies  
-
-pip install -r requirements.txt
-
-# 4. Execute the jupyter book
-
-jupyter book start --execute
-
-```
 ::::
 
 ---
 
-## Volume 1: Probability & Statistics
+## How to approach these notes
 
-The materials for the first volume are largely ready[^incomplete], with the topic pages available via the menu to the ←left of this page. The contents of each page are on the menu to the right→. 
+The vast majority of humans are in a state of **Unconscious Ignorance**[^unknownunknowns] when it comes to statistics and probability, and choosing to leave that very comfortable state is brave and noble in my opinion. And entirely achievable. In my experience as a student and educator **it takes at least three passes to really understand something new**; this is very likely to be the case for the more advanced topics we will explore in Part 2, but there are "gotchas" even in the Part 1 topics.
+  * 🌵 First Rodeo: we find out that there are things we don't understand: **Conscious Ignorance**. 
+  * 🌵🌵 Second Rodeo: we figure out what those things mean for us: **Conscious Competence**.
+  * 🌵🌵🌵 Third Rodeo: we get an instinct for how to apply them: **Unconscious Competence**.
 
-[^incomplete]: Incomplete sections are marked with 🚧 
+[^unknownunknowns]: Unconscious Ignorance: I don't know anything, and I am not aware that I don't know anything. See the [Rumsfeld Matrix](https://en.wikipedia.org/wiki/There_are_unknown_unknowns)
 
-**Read and Execute Online**
-: [```https://dorksquith.github.io/DataAnalysisTechniques/```](https://dorksquith.github.io/DataAnalysisTechniques/)
 
-  On each page you will see a "power button" ⏻ on the right below the page heading. Press this to connect the jupyter server. Once connected[^slow], a "play button" ▷ will appear - press this to run the python snippets embedded in the corresponding page. It won't have any effect on this page, because there is no python here.
+:::{tip} Avoiding Overwhelm
+If this is your first rodeo and you try to absorb everything at once, you might be tempted to embark on a frenzy of downloading/opening (or - god forbid - printing 😱) "all the things". If you do that you will find yourself in a situation of lots of open browser tabs, an impending feeling of doom, and no more insight than you had before you looked at this page.
 
-[^slow]: This is annoyingly slow - I am seeking a better solution
+My advice is to make yourself comfortable, and follow the suggested module structure in these notes. These resources are not going anywhere, and the notes will refer to them at the appropriate moments.
+:::
 
-**Read and Execute Offline**
+---
+
+## Using these notes
+
+The chapters are in the menu to the ←left of this page, grouped into Part 1 and Part 2; the contents of each page are in the menu to the right→.
+
+:::{warning} Code does not run automatically online
+If you are viewing these notes at [dorksquith.github.io/DataAnalysisTechniques](https://dorksquith.github.io/DataAnalysisTechniques/), the code cells will not execute automatically.
+
+- **Recommended:** clone the notes and execute them locally (instructions in the dropdown below).
+- **Online:** press the "power button" ⏻ on the right below the page heading to connect the jupyter server, then the "play button" ▷ to run the python on that page.
+:::
+
+::::{dropdown} Clone and execute locally
 
 For the commands below, you need 
 
@@ -92,24 +110,48 @@ For the commands below, you need
   # run the jupyter book and open in browser by pasting http://localhost:3000 into eg chrome 
   jupyter book start --execute
 ```
+::::
 
-[Help!](#help)
+(coursework)=
+::::{dropdown} Quick Start (Coursework) Instructions
+
+If you have set up python, pip on your computer and are in a folder containing the myst.yml, requirements.txt, and eg Report.md files (for example if you are in one of the template coursework folders I have provided), you can run these steps:
+
+```
+# 1. Create virtual python environment
+
+python3 -m venv .venv
+
+# 2. Activate virtual python environment
+
+# on mac osx or unix
+source .venv/bin/activate
+
+# on windows
+.venv\Scripts\activate
+
+# 3. Install dependencies  
+
+pip install -r requirements.txt
+
+# 4. Execute the jupyter book
+
+jupyter book start --execute
+
+```
+::::
 
 **Exercises**
-: I am in the process of converting and uploading exercises (math and python) for all the topics. For [Terminology & Concepts](#chapter:tandc) and [Probability Essentials](#chapter:pe), there are some good exercises in the OpenStax text book which I have linked at the bottom of those pages.
+: The [workshops](../workshops/Workshops.md) have exercises with worked solutions.
 
 **Prerequisites**
-: I have tried to write this assuming the smallest possible amount of math background for Volume 1. If you have not had the privilege of meeting integrals before, see [HELM 13](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%2013%20Integration.pdf), for matrices, see [HELM 7](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%207%20Matrices.pdf), and for exponentials and natural logs, see [HELM 6](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%206%20Exponential%20and%20Logarithmic%20Functions.pdf)
+: I have tried to write this assuming the smallest possible amount of math background for Part 1. If you have not had the privilege of meeting **integrals** before, see [HELM 13](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%2013%20Integration.pdf), for **matrices**, see [HELM 7](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%207%20Matrices.pdf), and for **exponentials and natural logs**, see [HELM 6](https://www.lboro.ac.uk/media/media/schoolanddepartments/mlsc/downloads/HELM%20Workbook%206%20Exponential%20and%20Logarithmic%20Functions.pdf)
 
-:::{note} Scope: Continuous and Numerical Data
-Volume 1 focuses on continuous and numerical data — the setting where probability distributions, means, variances, and correlations apply directly. **Categorical data** (nominal labels, ordinal ratings, text fields) requires encoding and preprocessing before most of these techniques can be applied. If your data includes categorical variables, the following are good starting points:
-- [Scikit-learn preprocessing guide](https://scikit-learn.org/stable/modules/preprocessing.html): encoding strategies including one-hot encoding and ordinal encoding
-- Géron, *Hands-On Machine Learning* (O'Reilly), Ch. 2: a practical walkthrough of the full data pipeline including categorical handling
-- [fastai tabular tutorial](https://docs.fast.ai/tutorial.tabular.html): a modern deep-learning perspective on mixed categorical/numerical (tabular) data
-:::
+---
 
-**Outlines & Learning Objectives**
-: The dropdowns below list the proposed Learning Objectives for each topic. Please do not hesitate to add your own - we are all on our own journeys.
+## Part 1: Probability & Statistics
+
+Learning objectives for each topic are in the dropdowns below. Please do not hesitate to add your own - we are all on our own journeys.
 
 [//]: # ( Terminology & Concepts)
 [//]: # ( Relies on: N/A)
@@ -236,7 +278,9 @@ Volume 1 focuses on continuous and numerical data — the setting where probabil
 
 ---
 
-## Volume 2: Parameter Estimation & Fitting 
+## Part 2: Parameter Estimation & Fitting
+
+Learning objectives for each topic are in the dropdowns below. Please do not hesitate to add your own - we are all on our own journeys.
 
 
 
@@ -411,19 +455,6 @@ I recommend Bookmarking these 3 excellent resources:
 
 ### Computing 
 
-(help)=
-:::{seealso} Help!
-
-If you are new to git, see [set-up-git](https://docs.github.com/en/get-started/git-basics/set-up-git). 
-  
-If you are new to using the command line, see [this useful reference](https://gist.github.com/bradtraversy/cc180de0edee05075a6139e42d5f28ce).
-  
-If you are new to pip / python, see [this guide](https://packaging.python.org/en/latest/guides/installing-using-pip-and-virtual-environments/).
-  
-Also, ask Lily and Tom in the week 1 workshop.
-:::
-
-
 * **[Scientific Python](https://lectures.scientific-python.org/)**: Superb long-term reference. I expect it will help you in this module and beyond.
 
 [//]: # ( https://realpython.com/numpy-scipy-pandas-correlation-python/#correlation)
@@ -434,29 +465,19 @@ Also, ask Lily and Tom in the week 1 workshop.
 
 ### Math
 
-The vast majority of humans are in a state of **Unconscious Ignorance**[^unknownunknowns] when it comes to statistics and probability, and choosing to leave that very comfortable state is brave and noble in my opinion. And entirely achievable. In my experience as a student and educator **it takes at least three passes to really understand something new**; this is very likely to be the case for the more advanced topics we will explore in Volume 2, but there are "gotchas" even in the Volume 1 topics.
-  * 🌵 First Rodeo: we find out that there are things we don't understand: **Conscious Ignorance**. 
-  * 🌵🌵 Second Rodeo: we figure out what those things mean for us: **Conscious Competence**.
-  * 🌵🌵🌵 Third Rodeo: we get an instinct for how to apply them: **Unconscious Competence**.
+The cacti show which rodeo each resource suits.
 
-[^unknownunknowns]: Unconscious Ignorance: I don't know anything, and I am not aware that I don't know anything. See the [Rumsfeld Matrix](https://en.wikipedia.org/wiki/There_are_unknown_unknowns)
+* 🌵 **[Math Methods A](#chapter:mma)**: an appendix in these notes covering functions, logarithms, differentiation, and integration.
+* 🌵 **[Helping Engineers Learn Math (HELM)](https://www.lboro.ac.uk/departments/mlsc/student-resources/helm-workbooks/)**: If your math is rusty, I recommend looking at the relevant workbooks here.
+* 🌵🌵 **[Math Methods B](#chapter:mmb)**: an appendix in these notes collecting the longer derivations referenced from the main chapters: the Gamma function, variable transforms, proofs of variance estimator bias and MSE, the Delta Method, and the Cramér–Rao bound.
+* 🌵🌵 **[Stats Course by Glen Cowan](https://www.pp.rhul.ac.uk/~cowan/stat_course.html)**: If this is not your first rodeo, this is a good lecture course to dip into for more challenging work. It is the one I followed as a PhD student, and is geared towards particle physicists. 
+* 🌵🌵🌵 **[Graduate Lectures on Statistics by Mark Thomson](https://www.hep.phy.cam.ac.uk/~thomson/lectures/lectures.html)**: If this is not your second rodeo, this is an excellent set of very condensed notes - best suited to experts who need to brush up. Also geared towards particle physicists.
 
+### Beyond continuous data
 
-:::{tip} Avoiding Overwhelm
-If this is your first rodeo and you try to absorb everything at once, you might be tempted to embark on a frenzy of downloading/opening (or - god forbid - printing 😱) "all the things". If you do that you will find yourself in a situation of lots of open browser tabs, an impending feeling of doom, and no more insight than you had before you looked at this page.
-
-My advice is to make yourself comfortable, and follow the suggested module structure in these notes. These resources are not going anywhere, and the notes will refer to them at the appropriate moments.
+:::{note} Scope: Continuous and Numerical Data
+These notes focus on continuous and numerical data — the setting where probability distributions, means, variances, and correlations apply directly. **Categorical data** (nominal labels, ordinal ratings, text fields) requires encoding and preprocessing before most of these techniques can be applied. We work through one categorical example in the Bayesian Inference feedback class (on Canvas). If your data includes categorical variables, the following are apparently good starting points:
+- [Scikit-learn preprocessing guide](https://scikit-learn.org/stable/modules/preprocessing.html): encoding strategies including one-hot encoding and ordinal encoding
+- Géron, *Hands-On Machine Learning* (O'Reilly), Ch. 2: a practical walkthrough of the full data pipeline including categorical handling
+- [fastai tabular tutorial](https://docs.fast.ai/tutorial.tabular.html): a modern deep-learning perspective on mixed categorical/numerical (tabular) data
 :::
-
-* **[Math Methods A](#chapter:mma)** and **[Math Methods B](#chapter:mmb)**: Dedicated appendices in these notes collecting the longer derivations referenced from the main chapters. Math Methods A covers functions, logarithms, differentiation, and integration. Math Methods B covers the Gamma function, variable transforms, proofs of variance estimator bias and MSE, the Delta Method, and the Cramér–Rao bound.
-* **[Helping Engineers Learn Math (HELM)](https://www.lboro.ac.uk/departments/mlsc/student-resources/helm-workbooks/)**: If your math is rusty, I recommend looking at the relevant workbooks here.
-* **[Stats Course by Glen Cowan](https://www.pp.rhul.ac.uk/~cowan/stat_course.html)**: If this is not your first rodeo, this is a good lecture course to dip into for more challenging work. It is the one I followed as a PhD student, and is geared towards particle physicists. 
-* **[Graduate Lectures on Statistics by Mark Thomson](https://www.hep.phy.cam.ac.uk/~thomson/lectures/lectures.html)**: If this is not your second rodeo, this is an excellent set of very condensed notes - best suited to experts who need to brush up. Also geared towards particle physicists.
-
-
-
-
-
-
-
-

@@ -924,18 +924,4 @@ P(A) &= \int \limits_{-\infty}^{x} \int \limits_{-\infty}^{\infty} f_{XY}(x',y)\
      &= F_{X}(x) &\leftarrow F_{X}(x) \mathsf{\; is\; the\;marginal\; CDF\; for\; X} \\
 \end{aligned}
 
-``` 
-
-
-
-
-(sec:pe_exe)=
-### Exercises
-
-If you want some extra practice on these essential probability concepts, the (free) OpenStax Text Book [Introductory Statistics](https://openstax.org/details/books/introductory-statistics-2e) has some [Chapter 3 Practice](https://openstax.org/books/introductory-statistics-2e/pages/3-practice).
-
-
-
-
-
-
+```

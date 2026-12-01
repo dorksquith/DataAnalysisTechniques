@@ -9,3 +9,7 @@ _build/
 *~
 workshops/WorkshopZ*
 scripts/
+classes/
+
+# Private planning docs (module change form, oral exam bank) - never commit
+modulesplitproposal/

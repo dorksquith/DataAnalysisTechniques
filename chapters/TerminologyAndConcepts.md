@@ -568,11 +568,3 @@ plt.legend()
 plt.show()
 
 ```
-
-(sec:tandc_exe)=
-### Exercises
-
-
-If you want some extra practice on these concepts, the (free) OpenStax Text Book [Introductory Statistics](https://openstax.org/details/books/introductory-statistics-2e) has some [Chapter 1 Practice](https://openstax.org/books/introductory-statistics-2e/pages/1-practice).
-
-

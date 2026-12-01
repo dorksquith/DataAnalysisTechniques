@@ -42,13 +42,7 @@ There are two ways of viewing probabilities: Frequentist and Bayesian. In this m
 
 **Bayesian**: probability is a degree of belief — a measure of how strongly we expect something to happen given available evidence. Unlike the frequentist, a Bayesian can assign a probability to a one-off event. Prior knowledge is incorporated formally via Bayes' theorem, which updates beliefs in light of new data.
 
-Let's anthropomorphise these interpretations by introducing a Frequentist, Fernanda, and a Bayesian, Betty, imagined by Gemini in [](#fig:pe_fer).
-
-:::{figure} /figures/FernandaAndBetty.jpeg
-:label: fig:pe_fer
-
-Fernanda and Betty.
-:::
+Let's anthropomorphise these interpretations by introducing a Frequentist, Fernanda, and a Bayesian, Betty.
 
 
 (sec:pe_whekey)=

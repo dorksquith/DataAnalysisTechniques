@@ -70,12 +70,6 @@ A theory that passes all the tests accessible by our imaginations and technologi
 
 To test our models we must gather data as evidence. How much data do we need? No amount is ever enough!
 
-:::{figure} /figures/HeartData.jpeg
-:label: fig:tandc_hrt
-
-A robot who loves data.
-:::
-
 The **Population** refers to the maximum number of data points we can possibly gather in terms of the subject of our hypothesis or model. If we are modelling adult human heights in 2026, the population would be all adults alive in 2026. If we are modelling the heights of women between the ages of 22-25, our population would be all women between the ages of 22 and 25.
 
 A **Sample** is a subset of the population. If certain criteria are met, we can use the sample as a proxy for the population. For a sample to be **Representative** of the Population, it must be reasonably large and it must be unbiased. Lots more on this to come.
@@ -90,12 +84,6 @@ A **Sample** is a subset of the population. If certain criteria are met, we can 
 
 An example of a **Variable** is height. We can think of "height" as a label for a property that can be measured. Any particular heights that we are able to measure are samples from the theoretical distribution of all possible heights. This underlying truth distribution has an infinite number of data points, and it lives in the theoretical universe. 
 
-
-:::{figure} /figures/TheoreticalUniverse.png
-:label: fig:tandc_thu
-
-An attempt at a visual explanation of the Underlying Truth distribution.
-:::
 
 We call variables such as height **Random Variables (RVs)** because their value is the outcome of a random process: measuring the height of a randomly chosen individual. The “random” refers to the act of sampling — we do not know in advance which person we will select, and therefore do not know in advance what value we will observe. Each measurement is one realisation drawn from the underlying probability distribution of heights across the whole population.
 
@@ -393,12 +381,6 @@ We won't be using these in this module, just including for reference.
 
 (sec:tandc_ranpse)=
 ## Random and Pseudorandom Numbers
-
-:::{figure} /figures/RandomRobot.jpg
-:label: fig:tandc_rob
-
-A robot discussing the difference between random and pseudorandom data with their students.
-:::
 
 
 A **Random Number** is a term used to describe a value that is produced by a random (unpredictable) process.

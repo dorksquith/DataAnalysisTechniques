@@ -97,16 +97,6 @@ A Critical Region $W$ is a region of the Sample Space $S$ in which the probabili
 
 [^verysmall]: "very small" is a qualitative term, which will be defined quantitatively as part of our test.
 
-:::{figure} 
-:label: fig:hyp_robcrit
-:align: right
-:width: 40%
-
-![](../figures/RobotCritRegion.jpeg)
-
-A Robot showing their friends a simple critical region.
-:::
-
 The region $W$ can have any shape, making it suitable for tests involving multivariate data. The simplest possible definition of $W$ for univariate data would be to draw a vertical line (a ‘cut’) and define $W$ as being on one side of it, as illustrated by our robot friends in [](#fig:hyp_robcrit).
 
 A **Positive Result** means that we have found our data x in the critical region, $W$, ($x \in W$) and so we **reject the Null Hypothesis**.
@@ -173,7 +163,7 @@ Defining a critical region involves carefully defining a test statistic[^examp] 
 
 Notice that [](#eq:hyp_testw) is a Conditional Probability. The Condition is $H_0$: we are conditioning on the Truth, which cannot be known by us.
 
-We previously noted that the [True Underlying Distribution](#fig:tandc_thu) lives in the Theoretical Universe. In our real, physical universe all we can do is look at statistically-limited (finite) samples from it.
+We previously noted that the [True Underlying Distribution](#sec:tandc_ranvar) lives in the Theoretical Universe. In our real, physical universe all we can do is look at statistically-limited (finite) samples from it.
 
 When we consider a hypothesis, we are considering a theoretical universe in which that hypothesis is correct. The null and alternative hypotheses cannot both be correct in the same universe. So, when we design a test that is conditional on $H_0$, we are simply testing the compatibility of our data from the physical universe with one possible theoretical universe. The same goes for $H_1$ and any other Hypothetical Universe we care to think up. 
 

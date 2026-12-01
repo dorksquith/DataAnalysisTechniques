@@ -481,3 +481,12 @@ These notes focus on continuous and numerical data — the setting where probabi
 - Géron, *Hands-On Machine Learning* (O'Reilly), Ch. 2: a practical walkthrough of the full data pipeline including categorical handling
 - [fastai tabular tutorial](https://docs.fast.ai/tutorial.tabular.html): a modern deep-learning perspective on mixed categorical/numerical (tabular) data
 :::
+
+---
+
+## Contributors
+
+- Tom Stevenson (teaching assistant, 2026–present) wrote the [Unix Cheatsheet](#chapter:unixcs) and runs the workshops.
+- Thiago Sogo Bezerra (teaching assistant, 2025/26) helped develop the workshops, including the Gaussian contour levels.
+
+% TODO: thank the previous module conveners here, once they have agreed, e.g. "These notes build on lecture material by previous conveners of 890F3, [names]."

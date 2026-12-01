@@ -8,7 +8,6 @@ project:
   description: Module 890F3, University of Sussex
   authors:
     - name: Lily Asquith
-    - name: Tom Stevenson
   github: https://github.com/dorksquith/DataAnalysisTechniques
   math:
     # LaTeX macros available in every page. \ynew is a new (predicted) observation.

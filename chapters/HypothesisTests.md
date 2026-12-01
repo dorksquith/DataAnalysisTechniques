@@ -97,7 +97,7 @@ A Critical Region $W$ is a region of the Sample Space $S$ in which the probabili
 
 [^verysmall]: "very small" is a qualitative term, which will be defined quantitatively as part of our test.
 
-The region $W$ can have any shape, making it suitable for tests involving multivariate data. The simplest possible definition of $W$ for univariate data would be to draw a vertical line (a ‘cut’) and define $W$ as being on one side of it, as illustrated by our robot friends in [](#fig:hyp_robcrit).
+The region $W$ can have any shape, making it suitable for tests involving multivariate data. The simplest possible definition of $W$ for univariate data would be to draw a vertical line (a ‘cut’) and define $W$ as being on one side of it.
 
 A **Positive Result** means that we have found our data x in the critical region, $W$, ($x \in W$) and so we **reject the Null Hypothesis**.
 

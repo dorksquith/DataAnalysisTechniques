@@ -9,6 +9,7 @@ project:
   authors:
     - name: Lily Asquith
   github: https://github.com/dorksquith/DataAnalysisTechniques
+  license: CC-BY-4.0
   math:
     # LaTeX macros available in every page. \ynew is a new (predicted) observation.
     '\ynew': '\widetilde{y}'

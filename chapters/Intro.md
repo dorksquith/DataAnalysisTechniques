@@ -10,8 +10,10 @@ kernelspec:
 numbering: false
 
 ---
+
+
 (chapter:intro)=
-# Data Analysis Techniques 890F3 ![ML is stats](/figures/ml-is-stats.png)
+# Data Analysis Techniques 890F3 
 
 
 This module teaches the probability and statistics needed to draw reliable conclusions from data, with every method implemented in Python. These notes are the core material: 13 chapters in two volumes, each with Python you can run in your browser, plus [workshops](../workshops/Workshops.md) with solutions and appendices on coding and mathematics. Around 60 students take the module each year, from MSc Data Science, MSc Physics, MPhys, PhD and other courses.
